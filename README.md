@@ -2,13 +2,13 @@
 
 👋 Hi, I’m Hannah Booth (@hannahjbooth)
 
-📚 I've completed a Skills Bootcamp in Web Development & Key Programming Skills
+💻 I currently work as an Apprentice Software Developer in a global healthcare tech organisation
 
-💭 I also spend a lot of my free time expanding my coding and technical knowledge
+📚 I also completed a Skills Bootcamp in Web Development & Key Programming Skills
 
-💻 I currently work as a Freelance Web Developer
+💭 I spend a lot of my free time expanding my coding and technical knowledge
 
-🌱 I am an aspiring Software Developer, and I am available for work!
+🌱 I also developed two websites for a small business owner, [OrthoPed](https://www.orthoped.co.uk) and [Buzzy Bees](https://buzzybeesphysio.co.uk)
 
 📫 How to reach me : by email ✉️ hannahjbooth9@gmail.com or via my 🔗 [LinkedIn profile](www.linkedin.com/in/hannah-booth-b92845156)
 
